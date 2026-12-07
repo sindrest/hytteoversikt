@@ -1,17 +1,19 @@
 {
-  "fetchedAt": "2026-11-30T19:58:52.512Z",
+  "fetchedAt": "2026-12-07T20:32:31.554Z",
   "lists": [
     {
       "title": "Prøv fiskelykken i vinter – fem fine steder for isfiske",
       "url": "https://tips.inatur.no/engerdal-fjellstyrene-isfiske/prov-fiskelykken-i-vinter-fem-fine-steder-for-isfiske/138647",
       "publishedAt": "2026-11-30T12:08:56.000Z",
       "cabinIds": [
+        "60c3790ce9cb830003c4f2ab",
         "52f4a367e4b0284c8ea5c5c2",
         "60ae801ecfb56400038cef44",
         "50f55e9fe4b0b1d8643888dd",
         "5b3483e1606d0a0003df01be",
         "5b34a4d1606d0a0003df03d0",
-        "59384abfe4b0736852cfdb0e"
+        "59384abfe4b0736852cfdb0e",
+        "6afdb6578709797a229259de"
       ]
     },
     {
@@ -301,6 +303,30 @@
         "690c830951b0647b5b6cc816",
         "570607a7e4b0e6deb0d5a857",
         "5caf0c8c0c42b400034a87cf"
+      ]
+    },
+    {
+      "title": "Finn fjellfisken i Hattfjelldal",
+      "url": "https://tips.inatur.no/finn-fjellfisken-i-hattfjelldal/135339",
+      "publishedAt": "2026-03-20T12:58:35.000Z",
+      "cabinIds": [
+        "64bf60b6ac200626b4aa1344",
+        "64be4756ff19932742eafe5b",
+        "64be5eb1ff19932742eb022d",
+        "6608febfbeaa4a6fd70839ed",
+        "64c751b8dc10f75ba8665f4c"
+      ]
+    },
+    {
+      "title": "Isfiske i Susendalen og omegn",
+      "url": "https://tips.inatur.no/isfiske-i-susendalen-og-omegn/135227",
+      "publishedAt": "2026-03-09T12:55:16.000Z",
+      "cabinIds": [
+        "64bf60b6ac200626b4aa1344",
+        "64be4756ff19932742eafe5b",
+        "64be5eb1ff19932742eb022d",
+        "6608febfbeaa4a6fd70839ed",
+        "64c751b8dc10f75ba8665f4c"
       ]
     },
     {
